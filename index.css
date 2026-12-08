@@ -1,0 +1,78 @@
+body {
+    background-color: rgb(3, 61, 47);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    text-align: center;
+    height: 100vh;
+    margin: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#container {
+    width: 300px;
+    margin: 100px auto;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.85);
+    border-radius: 15px;
+}
+
+h1 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 50px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+button {
+    border: 3px solid black;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: white;
+    font-weight: bold;
+    width: 200px;
+    margin-bottom: 5px;
+    border-radius: 20px;
+}
+
+#increment-btn {
+    background: rgb(80, 116, 231);
+}
+
+#save-btn {
+    background: rgb(221, 123, 42);
+}
+
+.count-el{
+    
+    border: 5px solid black;
+    border-radius: 100px;
+    width: 20%;
+    margin: auto;
+    padding: 5px;
+    background-color: aliceblue;
+    
+    
+}
+
+#save-el{
+    
+    width: auto;
+    padding: 10px;
+}
+
+
+#heading{
+    
+    width: auto;
+    padding: 5px;
+}
