@@ -52,6 +52,10 @@ button {
     background: rgb(221, 123, 42);
 }
 
+#reset-btn{
+    background:  rgb(95, 20, 20)
+}
+
 .count-el{
     
     border: 5px solid black;

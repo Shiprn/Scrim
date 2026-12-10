@@ -8,8 +8,25 @@ function increment() {
 }
 
 function save() {
+    if(count > 0) {
     let countStr = count + " - "
     saveEl.textContent += countStr
     countEl.textContent = 0
     count = 0
+    }
+
+    else {
+    saveEl.textContent = "Nothing to save"
+
+    setTimeout(function() {
+        reset()
+    }, 2000)
 }
+}
+
+function reset() {
+    countEl.textContent = 0
+    count = 0
+    saveEl.textContent = "Previous entries: "
+}
+
